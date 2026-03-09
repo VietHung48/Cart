@@ -1,0 +1,147 @@
+/* Reset nhẹ */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    margin: 20px;
+    color: #333;
+}
+
+/* Tiêu đề */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Bảng giỏ hàng */
+table.cart {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Header bảng */
+.cart thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.cart th,
+.cart td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover row */
+.cart tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Ảnh sản phẩm */
+.product-img {
+    width: 70px;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Input quantity */
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+}
+
+/* Buttons */
+button,
+input[type="submit"] {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 7px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Delete button màu đỏ */
+button[name^="delete"] {
+    background-color: #e74c3c;
+}
+
+button[name^="delete"]:hover {
+    background-color: #c0392b;
+}
+
+/* Login text */
+h3 {
+    text-align: right;
+    margin-right: 40px;
+}
+/* Grid hiển thị sản phẩm */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Card sản phẩm */
+.product-item {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+/* Hover hiệu ứng */
+.product-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Tên sản phẩm */
+.product-item h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Ảnh sản phẩm */
+.product-item img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* Giá */
+.product-item p {
+    font-size: 16px;
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Nút add to cart */
+.product-item button {
+    background-color: #4CAF50;
+    border: none;
+    padding: 8px 16px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product-item button:hover {
+    background-color: #45a049;
+}
+
+/* Input quantity */
+.product-item input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin-bottom: 8px;
+}

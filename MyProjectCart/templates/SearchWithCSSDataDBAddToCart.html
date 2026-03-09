@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Search Example with Flask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/search-result.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_table_dataframe.css') }}">
+</head>
+<body>
+    <h1>Search Example with Flask</h1>
+
+    {% if user_name %}
+        Hello, {{ user_name }} <a href="/logout">Logout</a>
+    {% else %}
+        Welcome! <a href="/login">Login</a>
+    {% endif %}
+
+    <form method="Submit" action="/viewcart">
+        <button type="submit">View Cart</button>
+    </form>
+
+    <form method="POST" action="/searchData">
+        <input type="text" name="searchInput" placeholder="Enter your search term">
+        <button type="submit">Search</button>
+    </form>
+
+    {% if search_text %}
+        <p>You searched for: {{ search_text }}</p>
+
+        <div class="product-grid">
+            {% for product in products %}
+            <div class="product-item">
+                <h2>{{ product[4] }}</h2>
+
+                <img src="{{ product[5] }}" alt="{{ product[5] }}">
+
+                <p>{{ product[6] }}</p>
+
+                <form action="/cart/add" method="POST">
+                    <input type="hidden" name="product_id" value="{{ product[0] }}">
+                    <input type="number" name="quantity" value="1" min="1">
+                    <button type="submit">Add to cart</button>
+                </form>
+            </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+</body>
+</html>
